@@ -1,25 +1,32 @@
-# AMP_Bot Docs
+# AMP_Bot Wiki
 
-Welcome! This wiki stores the AMP_Bot project documents.
+Welcome! This wiki holds the AMP_Bot project documents: how the lab computer is set up,
+how the hardware drivers are installed, and the problems we ran into along the way.
 
-## Documents
+Pages marked *(to do)* are placeholders — fill them in as the project goes.
 
-| Page | What it covers |
-|------|----------------|
-| [[Document Template\|Document-Template]] | Copy this to start a new document |
+## Overview and Introduction
 
-<!-- Add a row above for each new page: | [[Page Title]] | short description | -->
+- [[Introduction to AMP_Bot|Introduction-to-AMP_Bot]] *(to do)*
+- [[System Structure|System-Structure]]
+- [[FAQ]] *(to do)*
+- [[Known Issues|Known-Issues]]
 
-## How to add a document
+## Installation
 
-1. Click **New Page** (top right of the wiki).
-2. Type a title — use `-` instead of spaces if you like (e.g. `Husky-Setup`).
-3. Write the content (or paste from the [[Document Template|Document-Template]]).
-4. Click **Save page**.
-5. Come back here, click **Edit**, and add a row to the table above.
+- [[Ubuntu 24.04 and ROS 2 Jazzy|Ubuntu-24.04-and-ROS-2-Jazzy]]
+- [[Real-Time Kernel|Real-Time-Kernel]]
 
-## Word files
+## Hardware Drivers
 
-Wiki pages can't be `.docx`. Keep Word files in the main repo
-([Tina-1/AMP_Bot](https://github.com/Tina-1/AMP_Bot)) and link them here, e.g.
-`[My doc](https://github.com/Tina-1/AMP_Bot/blob/main/my-doc.docx)`.
+- [[UR Driver|UR-Driver]]
+- [[Azure Kinect ROS 2 Driver|Azure-Kinect-ROS-2-Driver]]
+
+## Tutorials
+
+- [[Launching the UR Driver|Launching-the-UR-Driver]] *(to do)*
+
+## Contributing to this Wiki
+
+- [[How to Add a Page|How-to-Add-a-Page]]
+- [[Document Template|Document-Template]]
