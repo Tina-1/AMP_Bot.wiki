@@ -16,7 +16,7 @@ See [[Ubuntu 24.04 and ROS 2 Jazzy|Ubuntu-24.04-and-ROS-2-Jazzy]] and [[Real-Tim
 
 | Device | ROS 2 driver | Page |
 |--------|--------------|------|
-| Universal Robots (UR) arm | UR ROS 2 driver, Jazzy branch | [[UR Driver|UR-Driver]] |
-| Azure Kinect camera | Azure Kinect ROS 2 driver (needs Sensor SDK 1.4) | [[Azure Kinect ROS 2 Driver|Azure-Kinect-ROS-2-Driver]] |
+| Universal Robots (UR) arm | UR ROS 2 driver, Jazzy branch | [[UR Driver\|UR-Driver]] |
+| Azure Kinect camera | Azure Kinect ROS 2 driver (needs Sensor SDK 1.4) | [[Azure Kinect ROS 2 Driver\|Azure-Kinect-ROS-2-Driver]] |
 
 *(to do)* — add a diagram or photo of how the devices connect to the lab computer.
