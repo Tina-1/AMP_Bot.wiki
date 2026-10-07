@@ -6,8 +6,8 @@ Welcome! This wiki stores the AMP_Bot project documents.
 
 | Page | What it covers |
 |------|----------------|
-| [[Document Template
-| [[Husky A200 Balto|Husky-A200-Balto]] | Our Husky robot: WSL networking, safety, arrow-key teleop |\|Document-Template]] | Copy this to start a new document |
+| [[Document Template\|Document-Template]] | Copy this to start a new document |
+| [[Husky A200 Balto\|Husky-A200-Balto]] | Our Husky robot: WSL networking, safety, arrow-key teleop |
 
 <!-- Add a row above for each new page: | [[Page Title]] | short description | -->
 
