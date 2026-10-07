@@ -18,5 +18,6 @@ See [[Ubuntu 24.04 and ROS 2 Jazzy|Ubuntu-24.04-and-ROS-2-Jazzy]] and [[Real-Tim
 |--------|--------------|------|
 | Universal Robots (UR) arm | UR ROS 2 driver, Jazzy branch | [[UR Driver\|UR-Driver]] |
 | Azure Kinect camera | Azure Kinect ROS 2 driver (needs Sensor SDK 1.4) | [[Azure Kinect ROS 2 Driver\|Azure-Kinect-ROS-2-Driver]] |
+| Force-torque sensor (via NetFT box) | `netft_utils` (edited) | [[Force-Torque Sensor Driver\|Force-Torque-Sensor-Driver]] |
 
 *(to do)* — add a diagram or photo of how the devices connect to the lab computer.
