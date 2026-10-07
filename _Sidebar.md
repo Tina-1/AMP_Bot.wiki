@@ -17,9 +17,5 @@
 **Tutorials**
 - [[Launching the UR Driver|Launching-the-UR-Driver]]
 
-**Contributing**
-- [[How to Add a Page|How-to-Add-a-Page]]
-- [[Document Template|Document-Template]]
-
 ---
 [Main repo](https://github.com/Tina-1/AMP_Bot)

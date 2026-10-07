@@ -25,8 +25,3 @@ Pages marked *(to do)* are placeholders — fill them in as the project goes.
 ## Tutorials
 
 - [[Launching the UR Driver|Launching-the-UR-Driver]] *(to do)*
-
-## Contributing to this Wiki
-
-- [[How to Add a Page|How-to-Add-a-Page]]
-- [[Document Template|Document-Template]]
