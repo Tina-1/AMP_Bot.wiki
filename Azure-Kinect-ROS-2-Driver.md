@@ -19,12 +19,10 @@ Edit the driver's includes to the `.hpp` names.
 
 ### `libusb` permission errors
 
-Install the udev rules and reload them:
+Install the udev rules and reload them to fix rules:
 
 ```bash
 sudo curl https://raw.githubusercontent.com/microsoft/Azure-Kinect-Sensor-SDK/master/scripts/99-k4a.rules -o /etc/udev/rules.d/99-k4a.rules
 sudo udevadm control --reload-rules
 sudo udevadm trigger
 ```
-
-*(to do)* — `setup.md` ends at "To fix rules" — finish this section.
