@@ -3,13 +3,10 @@
 Welcome! This wiki holds the AMP_Bot project documents: how the lab computer is set up,
 how the hardware drivers are installed, and the problems we ran into along the way.
 
-Pages marked *(to do)* are placeholders — fill them in as the project goes.
-
 ## Overview and Introduction
 
 - [[Introduction to AMP_Bot|Introduction-to-AMP_Bot]] *(to do)*
 - [[System Structure|System-Structure]]
-- [[FAQ]] *(to do)*
 - [[Known Issues|Known-Issues]]
 
 ## Installation
