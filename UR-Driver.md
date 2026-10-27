@@ -9,10 +9,9 @@ ROS 2 driver for the Universal Robots arm.
 
 ## Status
 
-- Network configuration issue solved — robot connected.
 - Driver launches. See [[Launching the UR Driver|Launching-the-UR-Driver]].
 
-*(to do)* — record the network settings (robot IP, PC IP) that fixed the connection.
+*(to do)* — record the network settings (robot IP, PC IP).
 
 ## References
 
