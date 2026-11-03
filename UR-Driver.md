@@ -13,6 +13,13 @@ ROS 2 driver for the Universal Robots arm.
 
 *(to do)* — record the network settings (robot IP, PC IP).
 
+
+| Units: | AMP_B | AMP_R |
+|------|-------|-------|
+| UR IP | 192.168.131.61 | |
+| Laptop IP | | |
+| FT IP | | |
+
 ## References
 
 - [Universal_Robots_ROS2_Driver](https://github.com/UniversalRobots/Universal_Robots_ROS2_Driver)
