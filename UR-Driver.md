@@ -16,10 +16,10 @@ ROS 2 driver for the Universal Robots arm.
 
 | Units: | AMP_B | AMP_R |
 |------|-------|-------|
-| UR IP | 192.168.131.61 | |
-| Laptop IP | | |
-| FT IP | | |
-
+| UR IP | 192.168.131.61 | 192.168.131.60 |
+| FT IP | 192.168.131.31 | |
+| Laptop (Switch) | 192.168.131.72 | |
+| Laptop (Wifi) | 192.168.50.175 | |
 ## References
 
 - [Universal_Robots_ROS2_Driver](https://github.com/UniversalRobots/Universal_Robots_ROS2_Driver)
