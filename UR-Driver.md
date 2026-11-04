@@ -7,6 +7,8 @@ ROS 2 driver for the Universal Robots arm.
 | Branch | Jazzy |
 | Commit | `4104ee9433c57aeaf9a5c75e3adefa451c8b7062` |
 
+Official documentation installation instructions specify running vcs on a file suffixed ``not-released.repos``. Jazzy branch (at the commit) does not have this file; therefore, you should skip the step.
+
 ## Status
 
 - Driver launches. See [[Launching the UR Driver|Launching-the-UR-Driver]].
