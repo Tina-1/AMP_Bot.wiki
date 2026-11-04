@@ -17,7 +17,7 @@ ROS 2 driver for the Universal Robots arm.
 | Units: | AMP_B | AMP_R |
 |------|-------|-------|
 | UR IP | 192.168.131.61 | 192.168.131.60 |
-| FT IP | 192.168.131.31 | |
+| FT IP | 192.168.131.31 | 192.168.131.30 |
 | Laptop (Switch) | 192.168.131.72 | 192.168.131.71 |
 | Laptop (Wifi) | 192.168.50.175 | 192.168.50.174 |
 ## References
