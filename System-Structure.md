@@ -9,6 +9,7 @@ An overview of the parts of AMP_Bot and how they fit together.
 | OS | Ubuntu **24.04** |
 | ROS | ROS 2 **Jazzy** |
 | Kernel | Real-time kernel **7.2.0**, **rt5** patch |
+| GPU | GA104M |
 
 See [[Ubuntu 24.04 and ROS 2 Jazzy|Ubuntu-24.04-and-ROS-2-Jazzy]] and [[Real-Time Kernel|Real-Time-Kernel]].
 
